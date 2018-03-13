@@ -67,7 +67,7 @@ Each thread will be executed for a number of ticks (slice), and afterwards, the 
 
 The starting code only implements a FIFO scheduler, i.e., only when the current thread finishes, the scheduler is called. In order to implement RR, the student must invoke the scheduler on each tick so as to check if a context switch is necessary.
 
-#### Priority-based round-robin/FIFO
+#### [Priority-based round-robin/FIFO](https://github.com/Severes1/operating-systems-pa-1/issues/2)
 There will be two priorities (HIGH PRIORITY and LOW PRIORITY). The priority of the thread is a parameter of the mythread create function. Threads with high priority (high-pri) will be scheduled following a FIFO policy, whereas threads with low priority (low-pri) will be scheduled following a Round-Robin policy. The requirements of this scheduler are the following:
 1. If a high-pri thread is created on the system:
    - If the current (on execution) thread is a low-pri, then the high-pri thread will acquire the CPU immediately. The preempted thread (the low-pri) has to be enqueued in the low priority ready-state queue. Additionally, its ticks or quantum will also be reset.
