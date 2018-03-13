@@ -2,21 +2,21 @@
  
 Contents
 
-1. [Introduction](https://github.ccs.neu.edu/mdailis/operating-systems-pa-1/wiki#introduction)
-2. [Starting Code](https://github.ccs.neu.edu/mdailis/operating-systems-pa-1/wiki#starting-code)
-3. [Student Work](https://github.ccs.neu.edu/mdailis/operating-systems-pa-1/wiki#student-work)
-   1. [Scheduling policies](https://github.ccs.neu.edu/mdailis/operating-systems-pa-1/wiki#scheduling-policies)
-      1. [Round-robin](https://github.ccs.neu.edu/mdailis/operating-systems-pa-1/wiki#round-robin)
-      2. [Priority-based round-robin/FIFO](https://github.ccs.neu.edu/mdailis/operating-systems-pa-1/wiki#priority-based-round-robinfifo)
-      3. [Priority-based round-robin/FIFO with voluntary context switching](https://github.ccs.neu.edu/mdailis/operating-systems-pa-1/wiki#priority-based-round-robinfifo-with-voluntary-context-switching)
-   2. [Output format](https://github.ccs.neu.edu/mdailis/operating-systems-pa-1/wiki#output-format)
-   3. [Requirements](https://github.ccs.neu.edu/mdailis/operating-systems-pa-1/wiki#requirements)
-4. [Evaluation](https://github.ccs.neu.edu/mdailis/operating-systems-pa-1/wiki#evaluation)
-5. [Assignment Submission](https://github.ccs.neu.edu/mdailis/operating-systems-pa-1/wiki#assignment-submission)
-   1. [Deadline and method](https://github.ccs.neu.edu/mdailis/operating-systems-pa-1/wiki#deadline-and-method)
-   2. [Submission](https://github.ccs.neu.edu/mdailis/operating-systems-pa-1/wiki#submission)
-   3. [Files to be submitted](https://github.ccs.neu.edu/mdailis/operating-systems-pa-1/wiki#files-to-be-submitted)
-   4. [Rules](https://github.ccs.neu.edu/mdailis/operating-systems-pa-1/wiki#rules)
+1. [Introduction](https://github.com/Severes1/operating-systems-pa-1/wiki#introduction)
+2. [Starting Code](https://github.com/Severes1/mdailis/operating-systems-pa-1/wiki#starting-code)
+3. [Student Work](https://github.com/Severes1/operating-systems-pa-1/wiki#student-work)
+   1. [Scheduling policies](https://github.com/Severes1/operating-systems-pa-1/wiki#scheduling-policies)
+      1. [Round-robin](https://github.com/Severes1/operating-systems-pa-1/wiki#round-robin)
+      2. [Priority-based round-robin/FIFO](https://github.com/Severes1/operating-systems-pa-1/wiki#priority-based-round-robinfifo)
+      3. [Priority-based round-robin/FIFO with voluntary context switching](https://github.com/Severes1/operating-systems-pa-1/wiki#priority-based-round-robinfifo-with-voluntary-context-switching)
+   2. [Output format](https://github.com/Severes1/operating-systems-pa-1/wiki#output-format)
+   3. [Requirements](https://github.com/Severes1/operating-systems-pa-1/wiki#requirements)
+4. [Evaluation](https://github.com/Severes1/operating-systems-pa-1/wiki#evaluation)
+5. [Assignment Submission](https://github.com/Severes1/operating-systems-pa-1/wiki#assignment-submission)
+   1. [Deadline and method](https://github.com/Severes1/operating-systems-pa-1/wiki#deadline-and-method)
+   2. [Submission](https://github.com/Severes1/operating-systems-pa-1/wiki#submission)
+   3. [Files to be submitted](https://github.com/Severes1/operating-systems-pa-1/wiki#files-to-be-submitted)
+   4. [Rules](https://github.com/Severes1/operating-systems-pa-1/wiki#rules)
 
 ## Introduction
 The aim of this programming assignment is to develop a process scheduler in C language. This programming assignment is composed of several tasks. This tasks correspond to the different schedulers, each one having a different policy and features. For each task, the student must develop a C code fulfilling a set of given requirements. A final report about the assignment must also be writ- ten. Instructions on how to submit the work are indicated in the corresponding section.
