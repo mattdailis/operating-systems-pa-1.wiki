@@ -135,7 +135,7 @@ Your solution MUST fulfill the following requirements:
 are not currently running, but ready to be scheduled.
    a. For plain round-robin you need to use one queue and for the round robin/FIFO you need to use two queues (one for low priority tasks and other for high priority tasks).
    b. Directly using the t state array for scheduling (as in the provided code) will not be considered a correct solution. You must use queues for keeping active processes.
-2. You have to protect the access to queues. In order to do that, you have use the functions enable interrupt and disable interrupt, disabling the in- terruptions during the queue processing (enqueue and dequeue operations). Explain in the report why this is necessary.
+2. You have to protect the access to queues. In order to do that, you have use the functions enable interrupt and disable interrupt, disabling the interruptions during the queue processing (enqueue and dequeue operations). Explain in the report why this is necessary.
 3. Your solution must use the context switching functions:
    - setcontext
    - makecontext
